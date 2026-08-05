@@ -1,33 +1,130 @@
 <div align="center">
-<img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" alt="Fan" align="center">
+
+# 👋 Welcome to My GitHub
+
+<img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" width="180">
+
+### Building intelligent systems, one project at a time.
+
+<img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif">
+
 </div>
+
+---
+
+# 👨‍💻 About Me
+
+- 🎓 17-year-old student preparing for university
+- 🤖 Future **Mechatronics Engineer**
+- 🧠 AI & Machine Learning enthusiast
+- 🐍 Python Developer
+- 🖥️ Desktop & Mobile App Developer
+- ☁️ Cloud AI Integration
+- 📚 Programming Instructor for young students
+- 🔬 Passionate about automation, robotics, and intelligent systems
+- 🌍 Interested in international education and fully funded scholarships
+
+---
+
+# 🚀 Current Focus
+
+- 🤖 Building my own AI Assistant from scratch
+- 🧠 Learning Machine Learning & Deep Learning
+- ⚙️ Designing scalable AI architectures
+- 📊 Data Analysis & Knowledge Systems
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 🌐 AI + Web Search Integration
+- 📱 Cross-platform applications with Python
+- 🦾 Robotics & Mechatronics
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript (Learning)
+
+### Frameworks & Libraries
+
+- Kivy
+- SQLAlchemy
+- Pandas
+- Authlib
+- PySide6 (Exploring)
+
+### AI
+
+- OpenAI APIs
+- Local LLMs
+- RAG
+- Prompt Engineering
+- AI Agents
+- Vector Databases (Learning)
+
+### Tools
+
+- Git
+- GitHub
+- VS Code
+- Linux
+- Windows
+
+---
+
+# 📖 Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Robotics
+- Mechatronics Engineering
+- Software Architecture
+- Automation
+- Cybersecurity
+- Educational Technology
+- Open Source
+
+---
+
+# 📈 Goals
+
+- 🚀 Build a professional AI assistant
+- 🤖 Develop intelligent robotics projects
+- 🎓 Earn a fully funded international scholarship
+- 🌍 Contribute to open-source projects
+- 📚 Create educational programming resources
+- 💼 Build impactful software that solves real-world problems
+
+---
+
+# 📊 GitHub
+
+<p align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+
+</p>
+
+---
+
+# 💡 Personal Philosophy
+
+> "Understand the system before trying to improve it."
+
+---
 
 <div align="center">
-<img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif" alt="Welcome" align="center">
-</div>
 
-<div align="center">
-to my personal GitHub profile!
-</div>
+### Thanks for visiting!
 
-<h3 align="center">
-<a href="https://cbp.io">Visit my personal homepage
-<img src="https://github.com/fnky/fnky/raw/fnky/img/website.gif" alt="Visit homepage" align="center">
-</a>
-</h3>
+Feel free to explore my repositories, leave feedback, or collaborate on exciting AI and robotics projects.
 
-<hr>
+<img src="https://github.com/fnky/fnky/raw/fnky/img/smile.gif">
 
-<div align="center">
-<p>Write something nice in my guest book:</p>
-<a href="https://github.com/fnky/fnky/issues"><img src="https://github.com/fnky/fnky/raw/fnky/img/guestbook.gif" alt="Guest book" align="center"></a>
-</div>
-
-<hr>
-
-<div align="center">
-<p>Have a good day!</p>
-<div>
-<img src="https://github.com/fnky/fnky/raw/fnky/img/smile.gif" alt="Smiley" align="center">
-</div>
 </div>
