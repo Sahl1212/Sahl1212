@@ -3,7 +3,7 @@
 # 👋 Welcome to My GitHub
 
 <div align="center">
-  <img src=""https://preview.redd.it/chibi-maomao-v0-hkryjo2ogc3f1.jpg?width=637&format=pjpg&auto=webp&s=611ad87160b50816073b0de45d22f3e7abe47242.jpg"" width="220" alt="Chibi Maomao">
+  <img src="<img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif"> 
 </div>
 
 
