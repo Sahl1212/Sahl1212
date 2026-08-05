@@ -26,7 +26,7 @@
 
 # 🚀 Current Focus
 
-- 🤖 Building my own AI Assistant from scratch
+- 🤖 Building my own AI Assistant using python
 - 🧠 Learning Machine Learning & Deep Learning
 - ⚙️ Designing scalable AI architectures
 - 📊 Data Analysis & Knowledge Systems
