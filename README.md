@@ -1,6 +1,7 @@
 # Hey 👋, I'm Sahl Sideeg!
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=000000&style=for-the-badge" alt="Profile Views"/>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Sahl1212&label=Profile%20Views&color=000000&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 <div align="left">
