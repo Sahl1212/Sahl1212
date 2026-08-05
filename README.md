@@ -14,7 +14,7 @@
 
 # 👨‍💻 About Me
 
-- 🎓 17-year-old student preparing for university
+- 🎓 Born in September 15th 2009 student preparing for university
 - 🤖 Future **Mechatronics Engineer**
 - 🧠 AI & Machine Learning enthusiast
 - 🐍 Python Developer
