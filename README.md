@@ -2,13 +2,11 @@
 
 # 👋 Welcome to My GitHub
 
-<img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" width="180">
-
-### Building intelligent systems, one project at a time.
-
-<img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif">
-
+<div align="center">
+  <img src="https://www.facebook.com/groups/theapothecarydiaries/posts/1411351170016214/" width="220" alt="Chibi Maomao">
 </div>
+
+
 
 ---
 
