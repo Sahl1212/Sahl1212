@@ -1,128 +1,232 @@
-<div align="center">
+# Hey 👋, I'm Sahl Sideeg!
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=000000&style=for-the-badge" alt="Profile Views"/>
+</p>
 
-# 👋 Welcome to My GitHub
+<div align="left">
 
-<div align="center">
-  <img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif"> 
+<img align="right" src="images/hello-world.gif" width="360"/>
+
+### 🧠 AI Engineer in Progress | Future Mechatronics Engineer
+
+Building intelligent systems, robotics, and AI assistants from scratch.
+
+I enjoy designing scalable software architectures, exploring machine learning, and creating tools that solve real-world problems. My long-term goal is to combine Artificial Intelligence with Robotics to build autonomous systems that are both practical and impactful.
+
 </div>
 
+<br>
 
+## 🚀 Current Focus
 
----
-
-# 👨‍💻 About Me
-
-- 🎓 Born in September 15th 2009 student preparing for university
-- 🤖 Future **Mechatronics Engineer**
-- 🧠 AI & Machine Learning enthusiast
-- 🐍 Python Developer
-- 🖥️ Desktop & Mobile App Developer
-- ☁️ Cloud AI Integration
-- 📚 Programming Instructor for young students
-- 🔬 Passionate about automation, robotics, and intelligent systems
-- 🌍 Interested in international education and fully funded scholarships
-
----
-
-# 🚀 Current Focus
-
-- 🤖 Building my own AI Assistant using python
+- 🤖 Building my own AI Assistant from scratch
 - 🧠 Learning Machine Learning & Deep Learning
-- ⚙️ Designing scalable AI architectures
-- 📊 Data Analysis & Knowledge Systems
 - 🔍 Retrieval-Augmented Generation (RAG)
-- 🌐 AI + Web Search Integration
-- 📱 Cross-platform applications with Python
+- ☁️ Cloud AI Integration
 - 🦾 Robotics & Mechatronics
+- 📱 Cross-platform applications with Python
+- 📚 Teaching programming to beginners
+- 🌍 Preparing for international scholarships
 
 ---
 
-# 🛠 Tech Stack
+## 🧐 More About Me
 
-### Languages
+- 🎂 **Born:** September 15, 2009
+- 🎓 Future Mechatronics Engineering Student
+- 🐍 Python is my primary language
+- 💻 Interested in AI, Robotics, Automation & System Design
+- 📖 Currently studying Mathematics, Physics and AI fundamentals
+- 🧩 I enjoy solving complex problems and designing modular systems
+- 🌱 Always learning something new
+- ⚡ Favorite philosophy:
+  > Understand the system before trying to improve it.
 
-- Python
-- SQL
-- HTML
-- CSS
-- JavaScript (Learning)
+---
 
-### Frameworks & Libraries
+## 🛠 Languages & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,js"/>
+</p>
+
+## 🗄️ Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres"/>
+</p>
+
+### AI & Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
+</p>
+
+- Pandas
+- NumPy
+- OpenAI API
+- RAG
+- Prompt Engineering
+
+---
+
+### Desktop & Mobile
+
+<p>
+<img src="https://skillicons.dev/icons?i=sqlite"/>
+</p>
 
 - Kivy
 - SQLAlchemy
-- Pandas
 - Authlib
-- PySide6 (Exploring)
 
-### AI
-
-- OpenAI APIs
-- Local LLMs
-- RAG
-- Prompt Engineering
-- AI Agents
-- Vector Databases (Learning)
+---
 
 ### Tools
 
-- Git
-- GitHub
-- VS Code
-- Linux
-- Windows
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker"/>
+</p>
 
 ---
 
-# 📖 Interests
+## 🎯 2026 Roadmap
 
-- Artificial Intelligence
-- Machine Learning
-- Robotics
-- Mechatronics Engineering
-- Software Architecture
-- Automation
-- Cybersecurity
-- Educational Technology
-- Open Source
-
----
-
-# 📈 Goals
-
-- 🚀 Build a professional AI assistant
-- 🤖 Develop intelligent robotics projects
-- 🎓 Earn a fully funded international scholarship
-- 🌍 Contribute to open-source projects
-- 📚 Create educational programming resources
-- 💼 Build impactful software that solves real-world problems
+- ✅ Advanced Python
+- ✅ SQL Databases
+- ✅ AI APIs
+- 🔄 Machine Learning
+- 🔄 Deep Learning
+- 🔄 Computer Vision
+- 🔄 NLP
+- 🔄 Robotics Programming
+- 🔄 Embedded Systems
+- 🔄 Build my own LLM-powered assistant
 
 ---
 
-# 📊 GitHub
+## 🚀 Featured Projects
+
+### 🤖 AI Assistant
+
+A modular AI assistant capable of:
+
+- Memory
+- File Processing
+- Image Understanding
+- Data Analysis
+- Web Search
+- Speech
+- Plugin Support
+- Cloud AI Integration
+
+---
+
+### 📚 Couch in Courses
+
+Educational content for beginner programmers, including:
+
+- Python
+- Scratch
+- Office Applications
+
+---
+
+### 🦾 Robotics Projects
+
+Upcoming robotics and mechatronics projects focused on intelligent automation.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
 
 </p>
 
 ---
 
-# 💡 Personal Philosophy
+## 📈 Contribution Graph
 
-> "Understand the system before trying to improve it."
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+
+</p>
+
+---
+
+## 💡 Interests
+
+- 🤖 Artificial Intelligence
+- 🦾 Robotics
+- ⚙️ Mechatronics Engineering
+- 📊 Machine Learning
+- 🧠 Neural Networks
+- ☁️ Cloud Computing
+- 🏗 Software Architecture
+- 📚 Education
+- 🌍 Open Source
+
+---
+
+## 🌿 Beyond Coding
+
+Outside of programming, I'm interested in:
+
+- 🧠 Cognitive Psychology
+- 📖 Philosophy
+- 🔍 Problem Solving
+- ♟ Strategic Thinking
+- 📚 Mystery Stories
+- ☕ Tea & Late-night Learning
+
+---
+
+## 🌿 Beyond Tech
+
+- 🧠 Cognitive Psychology
+- 📖 Philosophy
+- ♟ Strategy Games
+- 🔎 Mystery Stories
+- ☕ Continuous Learning
+
+---
+
+## 🔬 Scientific Interests
+
+- 🤖 Artificial Intelligence
+- 🦾 Robotics & Automation
+- ⚙️ Mechatronics Engineering
+- ⚡ Electricity & Electronics
+- 🔩 Mechanics
+- 🌌 Physics
+- 🧪 Chemistry
+- 🧬 Human Biology
+- 🧠 Cognitive Psychology
+- 📊 Mathematics
+- 💻 Computer Science
+
+---
+
+## 📫 Connect With Me
+
+- GitHub
+- LinkedIn *(Coming Soon)*
+- Portfolio *(Coming Soon)*
 
 ---
 
 <div align="center">
 
-### Thanks for visiting!
+## Thanks for stopping by!
 
-Feel free to explore my repositories, leave feedback, or collaborate on exciting AI and robotics projects.
+*"Every complex system begins with a single Hello, World."*
 
-<img src="https://github.com/fnky/fnky/raw/fnky/img/smile.gif">
+<img src="images/hello-world.gif" width="220">
 
 </div>
