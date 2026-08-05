@@ -3,7 +3,7 @@
 # 👋 Welcome to My GitHub
 
 <div align="center">
-  <img src="<img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif"> 
+  <img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif"> 
 </div>
 
 
