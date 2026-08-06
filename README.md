@@ -48,14 +48,9 @@ I enjoy designing scalable software architectures, exploring machine learning, a
 ## 🛠 Languages & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,html,css,js"/>
+<img src="https://skillicons.dev/icons?i=python,html,css,js"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="Microsoft SQL Server"/>
 </p>
 
-## 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres"/>
-</p>
 
 ### AI & Data Science
 
@@ -73,10 +68,6 @@ I enjoy designing scalable software architectures, exploring machine learning, a
 
 ### Desktop & Mobile
 
-<p>
-<img src="https://skillicons.dev/icons?i=sqlite"/>
-</p>
-
 - Kivy
 - SQLAlchemy
 - Authlib
@@ -86,7 +77,7 @@ I enjoy designing scalable software architectures, exploring machine learning, a
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker"/>
 </p>
 
 ---
