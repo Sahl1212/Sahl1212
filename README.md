@@ -1,223 +1,95 @@
-# Hey 👋, I'm Sahl Sideeg!
+# 👋 Hey, I'm Sahl.
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Sahl1212&label=Profile%20Views&color=000000&style=for-the-badge" alt="Profile Views"/>
-</p>
+### 💻 Developer • 🤖 AI & Robotics Enthusiast
 
-<div align="left">
+I turn ideas into things that **actually work**.
 
-<img align="right" src="images/hello-world.gif" width="360"/>
+I'm exploring **Web Development, AI, Machine Learning, Automation, and Robotics** — mainly with **Python, HTML, and CSS**, while learning **C#**.
 
-### 🧠 AI Engineer in Progress | Future Mechatronics Engineer
-
-Building intelligent systems, robotics, and AI assistants from scratch.
-
-I enjoy designing scalable software architectures, exploring machine learning, and creating tools that solve real-world problems. My long-term goal is to combine Artificial Intelligence with Robotics to build autonomous systems that are both practical and impactful.
-
-</div>
-
-<br>
-
-## 🚀 Current Focus
-
-- 🤖 Building my own AI Assistant from scratch
-- 🧠 Learning Machine Learning & Deep Learning
-- 🔍 Retrieval-Augmented Generation (RAG)
-- ☁️ Cloud AI Integration
-- 🦾 Robotics & Mechatronics
-- 📱 Cross-platform applications with Python
-- 📚 Teaching programming to beginners
-- 🌍 Preparing for international scholarships
+> **Learn. Build. Break. Understand. Improve.**
 
 ---
 
-## 🧐 More About Me
+## 🧠 What I'm Into
 
-- 🎂 **Born:** September 15, 2009
-- 🎓 Future Mechatronics Engineering Student
-- 🐍 Python is my primary language
-- 💻 Interested in AI, Robotics, Automation & System Design
-- 📖 Currently studying Mathematics, Physics and AI fundamentals
-- 🧩 I enjoy solving complex problems and designing modular systems
-- 🌱 Always learning something new
-- ⚡ Favorite philosophy:
-  > Understand the system before trying to improve it.
+🌐 **Web Development**
+🤖 **Artificial Intelligence**
+🧠 **Machine Learning**
+🦾 **Robotics & Automation**
+
+I'm especially interested in the space where **software meets intelligence and machines**.
 
 ---
 
-## 🛠 Languages & Technologies
+## 🛠️ My Stack
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,html,css,js"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="Microsoft SQL Server"/>
-</p>
+### Languages
 
+🐍 Python · 🌐 HTML · 🎨 CSS · 💻 C#
 
-### AI & Data Science
+### Python
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
-</p>
-
-- Pandas
-- NumPy
-- OpenAI API
-- RAG
-- Prompt Engineering
-
----
-
-### Desktop & Mobile
-
-- Kivy
-- SQLAlchemy
-- Authlib
-
----
+`Flask` · `Kivy` · `Tkinter` · `Pandas` · `TinyDB` · `BeautifulSoup`
 
 ### Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker"/>
-</p>
+`Git` · `GitHub` · `VS Code`
+
+🎬 Also interested in **video editing**.
 
 ---
 
-## 🎯 2026 Roadmap
+## 🚀 Currently Learning
 
-- ✅ Advanced Python
-- ✅ SQL Databases
-- ✅ AI APIs
-- 🔄 Machine Learning
-- 🔄 Deep Learning
-- 🔄 Computer Vision
-- 🔄 NLP
-- 🔄 Robotics Programming
-- 🔄 Embedded Systems
-- 🔄 Build my own LLM-powered assistant
+* 🧠 Machine Learning & AI
+* 💻 C#
+* 🦾 Robotics Programming
+* ⚙️ Automation
+* 🔧 Git & GitHub
 
 ---
 
-## 🚀 Featured Projects
+## 🏗️ What You'll Find Here
 
-### 🤖 AI Assistant
+This GitHub is my **development journey in public**.
 
-A modular AI assistant capable of:
+🐍 Python projects
+🌐 Web applications
+🤖 AI experiments
+🧪 Experiments & prototypes
+🛠️ Small tools
 
-- Memory
-- File Processing
-- Image Understanding
-- Data Analysis
-- Web Search
-- Speech
-- Plugin Support
-- Cloud AI Integration
+Not everything will be perfect.
 
----
-
-### 📚 Couch in Courses
-
-Educational content for beginner programmers, including:
-
-- Python
-- Scratch
-- Office Applications
+**That's the point.**
 
 ---
 
-### 🦾 Robotics Projects
+## 🎯 The Goal
 
-Upcoming robotics and mechatronics projects focused on intelligent automation.
+Start with software.
 
----
+Add intelligence.
 
-## 📊 GitHub Statistics
+Connect it to the real world.
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
+### 🦾 Build something useful.
 
 ---
 
-## 📈 Contribution Graph
+## 🎮 Beyond Code
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
-
-</p>
-
----
-
-## 💡 Interests
-
-- 🤖 Artificial Intelligence
-- 🦾 Robotics
-- ⚙️ Mechatronics Engineering
-- 📊 Machine Learning
-- 🧠 Neural Networks
-- ☁️ Cloud Computing
-- 🏗 Software Architecture
-- 📚 Education
-- 🌍 Open Source
-
----
-
-## 🌿 Beyond Coding
-
-Outside of programming, I'm interested in:
-
-- 🧠 Cognitive Psychology
-- 📖 Philosophy
-- 🔍 Problem Solving
-- ♟ Strategic Thinking
-- 📚 Mystery Stories
-- ☕ Tea & Late-night Learning
-
----
-
-## 🌿 Beyond Tech
-
-- 🧠 Cognitive Psychology
-- 📖 Philosophy
-- ♟ Strategy Games
-- 🔎 Mystery Stories
-- ☕ Continuous Learning
-
----
-
-## 🔬 Scientific Interests
-
-- 🤖 Artificial Intelligence
-- 🦾 Robotics & Automation
-- ⚙️ Mechatronics Engineering
-- ⚡ Electricity & Electronics
-- 🔩 Mechanics
-- 🌌 Physics
-- 🧪 Chemistry
-- 🧬 Human Biology
-- 🧠 Cognitive Psychology
-- 📊 Mathematics
-- 💻 Computer Science
-
----
-
-## 📫 Connect With Me
-
-- GitHub
-- LinkedIn *(Coming Soon)*
-- Portfolio *(Coming Soon)*
+🎮 Gaming · ▶️ YouTube · 🎌 Anime · 🎬 Video Editing
 
 ---
 
 <div align="center">
 
-## Thanks for stopping by!
+### Thanks for stopping by. 👋
 
-*"Every complex system begins with a single Hello, World."*
+**Still learning. Still building.**
+
+**One project at a time. 🚀**
 
 <img src="images/hello-world.gif" width="220">
 
