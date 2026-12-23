@@ -1,96 +1,68 @@
-# 👋 Hey, I'm Sahl.
+# Hi, I'm Sahl Sideeg 👋
 
-### 💻 Developer • 🤖 AI & Robotics Enthusiast
+### Junior Software Developer (Under Training) | Python, Flask, JavaScript & SQL
 
-I turn ideas into things that **actually work**.
-
-I'm exploring **Web Development, AI, Machine Learning, Automation, and Robotics** — mainly with **Python, HTML, and CSS**, while learning **C#**.
-
-> **Learn. Build. Break. Understand. Improve.**
+I build responsive web applications, REST APIs, AI-integrated tools, and cross-platform desktop applications using **Python, Flask, JavaScript, and SQL**. I'm based in **Alexandria, Egypt** and open to entry-level / junior software developer opportunities (on-site, hybrid, or remote).
 
 ---
 
-## 🧠 What I'm Into
+## 🛠️ Technical Skills
 
-🌐 **Web Development**
-🤖 **Artificial Intelligence**
-🧠 **Machine Learning**
-🦾 **Robotics & Automation**
-
-I'm especially interested in the space where **software meets intelligence and machines**.
-
----
-
-## 🛠️ My Stack
-
-### Languages
-
-🐍 Python · 🌐 HTML · 🎨 CSS · 💻 C#
-
-### Python
-
-`Flask` · `Kivy` · `Tkinter` · `Pandas` · `TinyDB` · `BeautifulSoup`
-
-### Tools
-
-`Git` · `GitHub` · `VS Code`
-
-🎬 Also interested in **video editing**.
+- **Software & Web:** Python, Flask, JavaScript (JS), Frontend Development, Tkinter
+- **APIs & Databases:** REST API Development (Python/Flask), API Integration, SQL, MySQL, TinyDB, CSV Data Systems
+- **AI & Data:** AI Assistant Development, Cloud Integration, Automated Web Data Collection
+- **Creative & Media:** Video Editing, Image Editing, Basic Visual Design
+- **Languages:** Arabic (Native), English (B2)
 
 ---
 
-## 🚀 Currently Learning
+## 🚀 Projects
 
-* 🧠 Machine Learning & AI
-* 💻 C#
-* 🦾 Robotics Programming
-* ⚙️ Automation
-* 🔧 Git & GitHub
+### AI Assistant
+`Python` · `AI` · `Databases`
 
----
+Developed an AI-integrated assistant featuring automated web data collection and persistent database storage.
 
-## 🏗️ What You'll Find Here
+### Python & Flask Applications
+`Python` · `Flask` · `JavaScript` · `SQL/MySQL`
 
-This GitHub is my **development journey in public**.
-
-🐍 Python projects
-🌐 Web applications
-🤖 AI experiments
-🧪 Experiments & prototypes
-🛠️ Small tools
-
-Not everything will be perfect.
-
-**That's the point.**
+- Built responsive web applications using Python, Flask, JavaScript, and relational SQL/MySQL databases.
+- Designed and implemented REST APIs with Python (Flask) and integrated SQL/MySQL database backends.
+- Engineered cross-platform desktop applications utilizing Tkinter, TinyDB, and CSV-based storage systems.
+- Published project codebases and educational programming repositories on GitHub.
 
 ---
 
-## 🎯 The Goal
+## 💼 Experience
 
-Start with software.
+**Programming & Technical Teaching Assistant** · Training Center  
+*Alexandria, Egypt · Jun 2026 – Present*
 
-Add intelligence.
-
-Connect it to the real world.
-
-### 🦾 Build something useful.
-
----
-
-## 🎮 Beyond Code
-
-🎮 Gaming · ▶️ YouTube · 🎌 Anime · 🎬 Video Editing
+- Instruct junior students in Python fundamentals and Scratch through structured, hands-on programming courses.
+- Develop educational materials, structured programming curricula, and Arabic-language instructional content.
+- Manage technical administration, computer lab maintenance, and day-to-day IT support to maintain reliable learning environments.
 
 ---
 
-<div align="center">
+## 🎓 Education
 
-### Thanks for stopping by. 👋
+**Sudan Secondary School Certificate (Science Department)**  
+Bashir Jadaa — Alexandria, Egypt · Graduation: 2026  
+**Grade:** 86.71%
 
-**Still learning. Still building.**
+---
 
-**One project at a time. 🚀**
+## 📜 Certifications & Achievements
 
-<img src="images/hello-world.gif" width="220">
+Programming Certificates · Competition Participation · Technical Workshops · Online Courses · School Achievements · Awards
 
-</div>
+---
+
+## 📫 Connect
+
+- **LinkedIn:** [in/sahl-sideeg](https://www.linkedin.com/in/sahl-sideeg/)
+- **Email:** [sahl.2@outlook.com](mailto:sahl.2@outlook.com)
+
+---
+
+*Always learning. Always building.*
